@@ -1,0 +1,2 @@
+self-check ok: adamw, default small model: data, 20 train losses and 1 val loss identical before and after; loss step 1 4.275485038757324, step 20 3.0793280601501465, val 2.967804431915283
+self-check ok: qadam 4/4 qbl 64 v_oct 8 m_pow 2, default small model: data, 20 train losses and 1 val loss identical before and after; loss step 1 4.275485038757324, step 20 3.078141212463379, val 2.9668192863464355

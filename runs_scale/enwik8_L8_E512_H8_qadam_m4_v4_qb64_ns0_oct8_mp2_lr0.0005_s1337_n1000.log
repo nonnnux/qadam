@@ -1,0 +1,23 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+enwik8 sha1 57b8363b814821dc9d47aa4d41f58733519076b2, vocab 205
+self-check ok: m/v round trip within one level, stochastic rounding unbiased (4, 8 bits; per tensor and blocks of 32/64/128; m_pow 1/2; v_octaves 8/12/16/32); m_pow 1 = linear grid
+self-check ok: norm_state round trip within one level of m/sqrt(stored v)
+self-check ok: qadam 32/32 {'qblock': 0, 'norm_state': False} vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 128, 'norm_state': False} vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 0, 'norm_state': True} vs AdamW, 20 steps, max |loss diff| 4.77e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 128, 'norm_state': True} vs AdamW, 20 steps, max |loss diff| 4.77e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 32, 'norm_state': False, 'v_octaves': 8, 'm_pow': 2.0} vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: linear lr at step 0 5e-06, step 99 0.0005, step 100 0.000499444, step 999 0
+model: 8 layers, 512 embd, 8 heads, vocab 205, 25353728 parameters
+{'ffn': 'dense', 'params': 25353728, 'ffn_params': 16777216, 'batch': 16, 'block': 128, 'layers': 8, 'heads': 8, 'embd': 512, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 0, 'topk': 0, 'steps': 1000, 'kv_bits_per_token': 262144, 'window_kv_bits': 33554432, 'opt': 'qadam', 'm_bits': 4, 'v_bits': 4, 'vocab': 205, 'lr_sched': 'linear', 'qblock': 64, 'norm_state': False, 'diag': False, 'v_octaves': 8, 'm_pow': 2.0, 'rule': 'adam', 'data': 'enwik8'}
+optimizer state: 28523216 bytes, 1.1250 bytes/param
+self-check ok: state bytes from tensors = codes + scales + step counters = 28523216
+self-check ok: step 0 loss 5.4579, ln(vocab) 5.3230, difference +0.1349 (allowed 0.5)
+memory: pre_model_bytes 1310720, state_bytes 28523216, weight_bytes 101414912, grad_bytes 101414912
+step 250 time 24.0s train 2.8816 val 2.5154 ms/step 96.0 tok/s 21344 val_sel 2.4691
+step 500 time 48.0s train 2.2548 val 2.1305 ms/step 96.1 tok/s 21310 val_sel 2.0968
+step 625 time 60.0s train 2.1187 val 2.0388 ms/step 96.0 tok/s 21335 val_sel 2.0046
+step 750 time 72.1s train 2.0199 val 1.9470 ms/step 96.1 tok/s 21320 val_sel 1.9190
+step 1000 time 96.1s train 1.8766 val 1.8338 ms/step 96.1 tok/s 21309 val_sel 1.7982
+summary: ffn dense steps 1000 time 96.1s train 1.8766 val 1.8338 ms/step 96.0 tok/s 21323 vram 765MiB opt qadam lr 0.0005 failed False

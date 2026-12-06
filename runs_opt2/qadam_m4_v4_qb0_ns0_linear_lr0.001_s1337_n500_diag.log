@@ -1,0 +1,22 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+self-check ok: m/v round trip within one level, stochastic rounding unbiased (4, 8 bits; per tensor and per block of 128)
+self-check ok: norm_state round trip within one level of m/sqrt(stored v)
+self-check ok: qadam 32/32 qblock 0 norm_state 0 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 qblock 128 norm_state 0 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 qblock 0 norm_state 1 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 qblock 128 norm_state 1 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: linear lr at step 0 1e-05, step 99 0.001, step 100 0.0009975, step 499 0
+{'ffn': 'dense', 'params': 10700928, 'ffn_params': 7077888, 'batch': 16, 'block': 128, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.001, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 50, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 0, 'topk': 0, 'steps': 500, 'kv_bits_per_token': 147456, 'window_kv_bits': 18874368, 'opt': 'qadam', 'm_bits': 4, 'v_bits': 4, 'vocab': 65, 'lr_sched': 'linear', 'qblock': 0, 'norm_state': False, 'diag': True}
+optimizer state: 10701552 bytes, 1.0001 bytes/param
+step 50 time 2.4s train 3.0150 val 2.5956 ms/step 47.2 tok/s 43405 val_sel 2.5904 m_err 1.624 m_bias -0.0007318 v_err 0.7103 v_bias -0.01
+step 100 time 4.7s train 2.5412 val 2.5181 ms/step 47.2 tok/s 43434 val_sel 2.5159 m_err 1.448 m_bias 0.001676 v_err 0.7136 v_bias -0.007067
+step 150 time 7.1s train 2.4470 val 2.3664 ms/step 47.3 tok/s 43330 val_sel 2.3693 m_err 1.471 m_bias -0.0009447 v_err 0.7172 v_bias -0.01537
+step 200 time 9.4s train 2.2687 val 2.2141 ms/step 46.9 tok/s 43636 val_sel 2.2195 m_err 1.494 m_bias -0.002918 v_err 0.7189 v_bias -0.006916
+step 250 time 11.8s train 2.1397 val 2.1588 ms/step 47.0 tok/s 43551 val_sel 2.1626 m_err 1.463 m_bias 0.0003353 v_err 0.718 v_bias -0.01303
+step 300 time 14.1s train 2.0472 val 2.0907 ms/step 47.1 tok/s 43470 val_sel 2.0927 m_err 1.484 m_bias -0.0001338 v_err 0.717 v_bias -0.01266
+step 350 time 16.5s train 1.9812 val 2.0375 ms/step 47.1 tok/s 43451 val_sel 2.0368 m_err 1.489 m_bias -0.00033 v_err 0.7203 v_bias -0.01267
+step 400 time 18.9s train 1.8866 val 1.9845 ms/step 47.0 tok/s 43581 val_sel 1.9890 m_err 1.45 m_bias -0.001742 v_err 0.7238 v_bias -0.0126
+step 450 time 21.2s train 1.8236 val 1.9291 ms/step 47.1 tok/s 43445 val_sel 1.9335 m_err 1.421 m_bias 0.001671 v_err 0.7206 v_bias -0.008421
+step 500 time 23.6s train 1.7708 val 1.8990 ms/step 47.1 tok/s 43471 val_sel 1.9043 m_err 1.397 m_bias 0.0004118 v_err 0.7193 v_bias -0.005062
+summary: ffn dense steps 500 time 23.6s train 1.7708 val 1.8990 ms/step 47.1 tok/s 43478 vram 487MiB opt qadam lr 0.001 failed False

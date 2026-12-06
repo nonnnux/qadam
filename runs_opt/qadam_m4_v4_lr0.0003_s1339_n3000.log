@@ -1,0 +1,21 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+self-check ok: m/v round trip within one level, stochastic rounding unbiased (4, 8 bits)
+self-check ok: qadam 32/32 vs AdamW, 20 steps, max |loss diff| 4.77e-07 < 0.0001
+{'ffn': 'dense', 'params': 10700928, 'ffn_params': 7077888, 'batch': 16, 'block': 128, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.0003, 'warmup': 100, 'seed': 1339, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 0, 'topk': 0, 'steps': 3000, 'kv_bits_per_token': 147456, 'window_kv_bits': 18874368, 'opt': 'qadam', 'm_bits': 4, 'v_bits': 4, 'vocab': 65}
+optimizer state: 10701552 bytes, 1.0001 bytes/param
+step 250 time 11.4s train 2.5775 val 2.2652 ms/step 45.7 tok/s 44831
+step 500 time 22.8s train 2.0333 val 1.9882 ms/step 45.6 tok/s 44895
+step 750 time 34.3s train 1.7818 val 1.8575 ms/step 45.8 tok/s 44712
+step 1000 time 45.8s train 1.6558 val 1.7660 ms/step 45.8 tok/s 44715
+step 1250 time 57.2s train 1.5664 val 1.7128 ms/step 45.8 tok/s 44739
+step 1311 time 60.0s train 1.5511 val 1.6953 ms/step 46.1 tok/s 44467
+step 1500 time 68.7s train 1.5095 val 1.6587 ms/step 46.1 tok/s 44467
+step 1750 time 80.2s train 1.4651 val 1.6332 ms/step 45.9 tok/s 44607
+step 2000 time 91.7s train 1.4237 val 1.6152 ms/step 45.9 tok/s 44600
+step 2250 time 103.1s train 1.4020 val 1.5789 ms/step 45.9 tok/s 44633
+step 2500 time 114.6s train 1.3705 val 1.5722 ms/step 45.8 tok/s 44709
+step 2619 time 120.0s train 1.3642 val 1.5812 ms/step 45.7 tok/s 44834
+step 2750 time 126.1s train 1.3492 val 1.5625 ms/step 46.0 tok/s 44501
+step 3000 time 137.6s train 1.3269 val 1.5551 ms/step 46.0 tok/s 44529
+summary: ffn dense steps 3000 time 137.6s train 1.3269 val 1.5551 ms/step 45.8 tok/s 44674 vram 403MiB opt qadam lr 0.0003 failed False

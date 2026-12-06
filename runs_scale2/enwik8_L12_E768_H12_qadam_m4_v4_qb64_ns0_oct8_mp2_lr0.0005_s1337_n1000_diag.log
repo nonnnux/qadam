@@ -1,0 +1,26 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+enwik8 sha1 57b8363b814821dc9d47aa4d41f58733519076b2, vocab 205
+self-check ok: m/v round trip within one level, stochastic rounding unbiased (4, 5, 8 bits; per tensor and blocks of 32/64/128; m_pow 1/2; v_octaves 8/12/16/32); m_pow 1 = linear grid
+self-check ok: norm_state round trip within one level of m/sqrt(stored v)
+self-check ok: qadam 32/32 {'qblock': 0, 'norm_state': False} vs AdamW, 20 steps, max |loss diff| 4.77e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 128, 'norm_state': False} vs AdamW, 20 steps, max |loss diff| 4.77e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 0, 'norm_state': True} vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 128, 'norm_state': True} vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 {'qblock': 32, 'norm_state': False, 'v_octaves': 8, 'm_pow': 2.0} vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: linear lr at step 0 5e-06, step 99 0.0005, step 100 0.000499444, step 999 0
+model: 12 layers, 768 embd, 12 heads, vocab 205, 85228800 parameters
+{'ffn': 'dense', 'params': 85228800, 'ffn_params': 56623104, 'batch': 16, 'block': 128, 'layers': 12, 'heads': 12, 'embd': 768, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': None, 'window': 0, 'topk': 0, 'steps': 1000, 'opt': 'qadam', 'm_bits': 4, 'v_bits': 4, 'vocab': 205, 'lr_sched': 'linear', 'qblock': 64, 'norm_state': False, 'diag': True, 'v_octaves': 8, 'm_pow': 2.0, 'rule': 'adam', 'data': 'enwik8'}
+optimizer state: 95882800 bytes, 1.1250 bytes/param
+self-check ok: state bytes from tensors = codes + scales + step counters = 95882800
+self-check ok: step 0 loss 5.5696, ln(vocab) 5.3230, difference +0.2466 (allowed 0.5)
+memory: pre_model_bytes 1310720, state_bytes 95882800, weight_bytes 340915200, grad_bytes 340915200
+step 191 time 60.2s train 2.9484 val 2.6444 ms/step 314.8 tok/s 6505 val_sel 2.5999 m_err 0.4399 m_bias 0.0001446 v_err 0.2737 v_bias 0.004557
+step 250 time 78.8s train 2.8471 val 2.4816 ms/step 315.8 tok/s 6486 val_sel 2.4306 m_err 0.4082 m_bias -7.569e-05 v_err 0.2844 v_bias -0.0009881
+step 381 time 120.3s train 2.4479 val 2.2515 ms/step 316.6 tok/s 6470 val_sel 2.2063 m_err 0.4058 m_bias -0.0001529 v_err 0.2953 v_bias -0.0009956
+step 500 time 157.9s train 2.2427 val 2.1250 ms/step 316.4 tok/s 6473 val_sel 2.0915 m_err 0.3914 m_bias -4.028e-05 v_err 0.3051 v_bias -0.0003206
+step 570 time 180.1s train 2.1700 val 2.0827 ms/step 316.1 tok/s 6479 val_sel 2.0412 m_err 0.4024 m_bias -9.964e-05 v_err 0.3105 v_bias -0.001107
+step 750 time 237.3s train 2.0276 val 1.9640 ms/step 318.0 tok/s 6441 val_sel 1.9356 m_err 0.4054 m_bias -0.0001858 v_err 0.3195 v_bias -0.0005593
+step 759 time 240.2s train 2.0248 val 1.9589 ms/step 318.2 tok/s 6435 val_sel 1.9320 m_err 0.4061 m_bias 1.495e-05 v_err 0.3188 v_bias -0.0005921
+step 948 time 300.3s train 1.9251 val 1.8684 ms/step 317.9 tok/s 6442 val_sel 1.8373 m_err 0.3907 m_bias 0.0001746 v_err 0.3239 v_bias 0.003545
+step 1000 time 316.8s train 1.8995 val 1.8580 ms/step 317.8 tok/s 6445 val_sel 1.8247 m_err 0.3942 m_bias -0.0001948 v_err 0.3251 v_bias 0.00375
+summary: ffn dense steps 1000 time 316.8s train 1.8995 val 1.8580 ms/step 316.7 tok/s 6466 vram 2619MiB opt qadam lr 0.0005 failed False

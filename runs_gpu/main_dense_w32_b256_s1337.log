@@ -1,0 +1,11 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+{'ffn': 'dense', 'params': 10750080, 'ffn_params': 7077888, 'batch': 16, 'block': 256, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 32, 'topk': 0, 'steps': 1500, 'kv_bits_per_token': 147456, 'window_kv_bits': 4718592}
+step 250 time 14.6s train 2.4548 val 2.1171 ms/step 57.6 tok/s 71169
+step 500 time 29.0s train 1.8064 val 1.8304 ms/step 57.7 tok/s 70955
+step 750 time 43.4s train 1.5620 val 1.7041 ms/step 57.8 tok/s 70909
+step 1000 time 57.9s train 1.4516 val 1.6514 ms/step 57.7 tok/s 70940
+step 1037 time 60.0s train 1.4395 val 1.6436 ms/step 57.9 tok/s 70763
+step 1250 time 72.3s train 1.3788 val 1.6254 ms/step 57.8 tok/s 70859
+step 1500 time 86.8s train 1.3232 val 1.5918 ms/step 57.8 tok/s 70877
+summary: ffn dense steps 1500 time 86.8s train 1.3232 val 1.5918 ms/step 57.7 tok/s 70948 vram 768MiB

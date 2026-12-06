@@ -1,0 +1,26 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+self-check ok: m/v round trip within one level, stochastic rounding unbiased (4, 8 bits; per tensor and per block of 128)
+self-check ok: norm_state round trip within one level of m/sqrt(stored v)
+self-check ok: qadam 32/32 qblock 0 norm_state 0 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 qblock 128 norm_state 0 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 qblock 0 norm_state 1 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: qadam 32/32 qblock 128 norm_state 1 vs AdamW, 20 steps, max |loss diff| 2.38e-07 < 0.0001
+self-check ok: linear lr at step 0 1e-05, step 99 0.001, step 100 0.000999655, step 2999 0
+{'ffn': 'dense', 'params': 10700928, 'ffn_params': 7077888, 'batch': 16, 'block': 128, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.001, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 0, 'topk': 0, 'steps': 3000, 'kv_bits_per_token': 147456, 'window_kv_bits': 18874368, 'opt': 'qadam', 'm_bits': 4, 'v_bits': 4, 'vocab': 65, 'lr_sched': 'linear', 'qblock': 0, 'norm_state': True, 'diag': False}
+optimizer state: 10701552 bytes, 1.0001 bytes/param
+step 250 time 13.0s train 2.5085 val 2.1762 ms/step 51.8 tok/s 39558 val_sel 2.1827
+step 500 time 26.0s train 1.9564 val 1.9291 ms/step 52.0 tok/s 39396 val_sel 1.9409
+step 750 time 38.9s train 1.7531 val 1.8389 ms/step 51.8 tok/s 39530 val_sel 1.8561
+step 1000 time 51.9s train 1.6476 val 1.7726 ms/step 52.0 tok/s 39402 val_sel 1.7974
+step 1156 time 60.0s train 1.5937 val 1.7376 ms/step 51.9 tok/s 39491 val_sel 1.7585
+step 1250 time 64.9s train 1.5609 val 1.6938 ms/step 52.0 tok/s 39391 val_sel 1.7159
+step 1500 time 77.9s train 1.5016 val 1.6475 ms/step 51.9 tok/s 39485 val_sel 1.6674
+step 1750 time 90.8s train 1.4424 val 1.6116 ms/step 51.9 tok/s 39429 val_sel 1.6279
+step 2000 time 103.8s train 1.4026 val 1.5835 ms/step 52.0 tok/s 39401 val_sel 1.6016
+step 2250 time 116.8s train 1.3591 val 1.5587 ms/step 51.8 tok/s 39541 val_sel 1.5735
+step 2313 time 120.0s train 1.3520 val 1.5533 ms/step 51.8 tok/s 39529 val_sel 1.5683
+step 2500 time 129.7s train 1.3215 val 1.5344 ms/step 51.9 tok/s 39479 val_sel 1.5530
+step 2750 time 142.7s train 1.2869 val 1.5151 ms/step 51.9 tok/s 39457 val_sel 1.5292
+step 3000 time 155.7s train 1.2477 val 1.5020 ms/step 51.8 tok/s 39538 val_sel 1.5166
+summary: ffn dense steps 3000 time 155.7s train 1.2477 val 1.5020 ms/step 51.9 tok/s 39473 vram 401MiB opt qadam lr 0.001 failed False

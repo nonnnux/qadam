@@ -1,0 +1,15 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+enwik8 sha1 57b8363b814821dc9d47aa4d41f58733519076b2, vocab 205
+self-check ok: linear lr at step 0 5e-06, step 99 0.0005, step 100 0.000499444, step 999 0
+model: 8 layers, 512 embd, 8 heads, vocab 205, 25353728 parameters
+{'ffn': 'dense', 'params': 25353728, 'ffn_params': 16777216, 'batch': 16, 'block': 128, 'layers': 8, 'heads': 8, 'embd': 512, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 0, 'topk': 0, 'steps': 1000, 'kv_bits_per_token': 262144, 'window_kv_bits': 33554432, 'opt': 'adamw', 'm_bits': 32, 'v_bits': 32, 'vocab': 205, 'lr_sched': 'linear', 'qblock': 0, 'norm_state': False, 'diag': False, 'v_octaves': 32, 'm_pow': 1.0, 'rule': 'adam', 'data': 'enwik8'}
+optimizer state: 202830096 bytes, 8.0000 bytes/param
+self-check ok: step 0 loss 5.4579, ln(vocab) 5.3230, difference +0.1349 (allowed 0.5)
+memory: pre_model_bytes 1310720, state_bytes 202830096, weight_bytes 101414912, grad_bytes 101414912
+step 250 time 15.3s train 2.8819 val 2.5257 ms/step 60.5 tok/s 33848 val_sel 2.4786
+step 500 time 30.4s train 2.2564 val 2.1329 ms/step 60.6 tok/s 33793 val_sel 2.0942
+step 750 time 45.6s train 2.0215 val 1.9496 ms/step 60.7 tok/s 33744 val_sel 1.9166
+step 988 time 60.1s train 1.8880 val 1.8419 ms/step 60.7 tok/s 33733 val_sel 1.8058
+step 1000 time 60.8s train 1.8830 val 1.8409 ms/step 60.9 tok/s 33649 val_sel 1.8046
+summary: ffn dense steps 1000 time 60.8s train 1.8830 val 1.8409 ms/step 60.6 tok/s 33778 vram 929MiB opt adamw lr 0.0005 failed False

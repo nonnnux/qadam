@@ -1,0 +1,22 @@
+10:01:22
+10:02:37 enwik8_L8_E512_H8_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0002_s1337_n1000: summary: ffn dense steps 1000 time 60.6s train 2.0174 val 1.9885 ms/step 60.5 tok/s 33877 vram 929MiB opt adamw lr 0.0002 failed False
+10:03:45 enwik8_L8_E512_H8_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0005_s1337_n1000: summary: ffn dense steps 1000 time 60.8s train 1.8830 val 1.8409 ms/step 60.6 tok/s 33778 vram 929MiB opt adamw lr 0.0005 failed False
+10:04:54 enwik8_L8_E512_H8_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1337_n1000: summary: ffn dense steps 1000 time 60.9s train 1.9200 val 1.8850 ms/step 60.7 tok/s 33713 vram 929MiB opt adamw lr 0.001 failed False
+10:06:43 enwik8_L8_E512_H8_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0002_s1337_n1000: summary: ffn dense steps 1000 time 94.7s train 2.0011 val 1.9712 ms/step 94.7 tok/s 21622 vram 765MiB opt qadam lr 0.0002 failed False
+10:08:34 enwik8_L8_E512_H8_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1337_n1000: summary: ffn dense steps 1000 time 96.1s train 1.8766 val 1.8338 ms/step 96.0 tok/s 21323 vram 765MiB opt qadam lr 0.0005 failed False
+10:10:25 enwik8_L8_E512_H8_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1337_n1000: summary: ffn dense steps 1000 time 95.5s train 1.9215 val 1.8864 ms/step 95.5 tok/s 21454 vram 765MiB opt qadam lr 0.001 failed False
+10:14:00 enwik8_L12_E768_H12_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0002_s1337_n1000: summary: ffn dense steps 1000 time 195.1s train 1.9223 val 1.8815 ms/step 195.0 tok/s 10505 vram 2485MiB opt adamw lr 0.0002 failed False
+10:17:35 enwik8_L12_E768_H12_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0005_s1337_n1000: summary: ffn dense steps 1000 time 195.3s train 1.8917 val 1.8491 ms/step 195.2 tok/s 10490 vram 2485MiB opt adamw lr 0.0005 failed False
+10:21:11 enwik8_L12_E768_H12_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1337_n1000: summary: ffn dense steps 1000 time 195.4s train 2.0050 val 1.9656 ms/step 195.3 tok/s 10485 vram 2485MiB opt adamw lr 0.001 failed False
+10:26:15 enwik8_L12_E768_H12_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0002_s1337_n1000: summary: ffn dense steps 1000 time 258.7s train 1.9124 val 1.8696 ms/step 258.7 tok/s 7917 vram 1947MiB opt qadam lr 0.0002 failed False
+10:31:20 enwik8_L12_E768_H12_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1337_n1000: summary: ffn dense steps 1000 time 258.7s train 1.8991 val 1.8594 ms/step 258.6 tok/s 7919 vram 1947MiB opt qadam lr 0.0005 failed False
+10:36:25 enwik8_L12_E768_H12_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1337_n1000: summary: ffn dense steps 1000 time 258.6s train 2.0207 val 1.9799 ms/step 258.6 tok/s 7920 vram 1947MiB opt qadam lr 0.001 failed False
+10:40:50 enwik8_L8_E512_H8_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0005_s1337_n4000: summary: ffn dense steps 4000 time 244.3s train 1.4004 val 1.4068 ms/step 61.0 tok/s 33556 vram 929MiB opt adamw lr 0.0005 failed False
+10:47:42 enwik8_L8_E512_H8_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1337_n4000: summary: ffn dense steps 4000 time 383.0s train 1.3971 val 1.4037 ms/step 95.7 tok/s 21390 vram 765MiB opt qadam lr 0.0005 failed False
+11:01:55 enwik8_L12_E768_H12_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0005_s1337_n4000: summary: ffn dense steps 4000 time 782.0s train 1.4718 val 1.4760 ms/step 195.5 tok/s 10477 vram 2485MiB opt adamw lr 0.0005 failed False
+11:20:53 enwik8_L12_E768_H12_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1337_n4000: summary: ffn dense steps 4000 time 1034.6s train 1.4822 val 1.4896 ms/step 258.6 tok/s 7919 vram 1949MiB opt qadam lr 0.0005 failed False
+11:25:18 enwik8_L8_E512_H8_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0005_s1338_n4000: summary: ffn dense steps 4000 time 244.2s train 1.3906 val 1.4032 ms/step 61.0 tok/s 33566 vram 929MiB opt adamw lr 0.0005 failed False
+11:32:07 enwik8_L8_E512_H8_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1338_n4000: summary: ffn dense steps 4000 time 380.0s train 1.3949 val 1.4019 ms/step 95.0 tok/s 21560 vram 765MiB opt qadam lr 0.0005 failed False
+11:46:19 enwik8_L12_E768_H12_adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.0005_s1338_n4000: summary: ffn dense steps 4000 time 781.4s train 1.4550 val 1.4623 ms/step 195.3 tok/s 10485 vram 2485MiB opt adamw lr 0.0005 failed False
+12:05:18 enwik8_L12_E768_H12_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1338_n4000: summary: ffn dense steps 4000 time 1034.4s train 1.4655 val 1.4736 ms/step 258.6 tok/s 7920 vram 1949MiB opt qadam lr 0.0005 failed False
+DONE

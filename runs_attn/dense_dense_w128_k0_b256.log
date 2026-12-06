@@ -1,0 +1,24 @@
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+{'ffn': 'dense', 'params': 10750080, 'ffn_params': 7077888, 'batch': 16, 'block': 256, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'threads': 8, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 128, 'topk': 0, 'steps': 1500, 'kv_bits_per_token': 147456, 'window_kv_bits': 18874368}
+step 99 time 60.6s train 2.7957 val 2.5168 ms/step 609.2 tok/s 6723
+step 198 time 120.6s train 2.6179 val 2.4096 ms/step 605.6 tok/s 6764
+step 250 time 152.1s train 2.5607 val 2.3415 ms/step 607.4 tok/s 6744
+step 296 time 180.1s train 2.4049 val 2.2634 ms/step 607.0 tok/s 6748
+step 395 time 240.2s train 2.2394 val 2.1046 ms/step 607.5 tok/s 6742
+step 494 time 300.4s train 2.0563 val 1.9683 ms/step 608.2 tok/s 6734
+step 500 time 304.1s train 2.0453 val 1.9592 ms/step 607.3 tok/s 6744
+step 593 time 360.5s train 1.8865 val 1.8675 ms/step 607.1 tok/s 6747
+step 692 time 420.6s train 1.7583 val 1.8213 ms/step 606.4 tok/s 6754
+step 750 time 455.8s train 1.6979 val 1.7756 ms/step 606.9 tok/s 6749
+step 790 time 480.0s train 1.6635 val 1.7528 ms/step 607.4 tok/s 6744
+step 889 time 540.0s train 1.5953 val 1.7043 ms/step 605.7 tok/s 6762
+step 988 time 600.2s train 1.5374 val 1.6832 ms/step 607.9 tok/s 6738
+step 1000 time 607.5s train 1.5320 val 1.6790 ms/step 611.0 tok/s 6704
+step 1087 time 660.4s train 1.4928 val 1.6595 ms/step 608.2 tok/s 6735
+step 1186 time 720.4s train 1.4546 val 1.6517 ms/step 605.4 tok/s 6765
+step 1250 time 759.5s train 1.4348 val 1.6277 ms/step 611.1 tok/s 6702
+step 1284 time 780.1s train 1.4229 val 1.6269 ms/step 606.1 tok/s 6758
+step 1383 time 840.4s train 1.3953 val 1.6136 ms/step 609.1 tok/s 6725
+step 1481 time 900.1s train 1.3722 val 1.6081 ms/step 608.7 tok/s 6729
+step 1500 time 911.7s train 1.3695 val 1.5946 ms/step 611.2 tok/s 6701
+summary: ffn dense steps 1500 time 911.7s train 1.3695 val 1.5946 ms/step 607.6 tok/s 6741

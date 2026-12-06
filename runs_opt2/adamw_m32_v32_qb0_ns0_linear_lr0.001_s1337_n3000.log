@@ -1,0 +1,19 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+self-check ok: linear lr at step 0 1e-05, step 99 0.001, step 100 0.000999655, step 2999 0
+{'ffn': 'dense', 'params': 10700928, 'ffn_params': 7077888, 'batch': 16, 'block': 128, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.001, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 0, 'topk': 0, 'steps': 3000, 'kv_bits_per_token': 147456, 'window_kv_bits': 18874368, 'opt': 'adamw', 'm_bits': 32, 'v_bits': 32, 'vocab': 65, 'lr_sched': 'linear', 'qblock': 0, 'norm_state': False, 'diag': False}
+optimizer state: 85607632 bytes, 8.0000 bytes/param
+step 250 time 7.0s train 2.5090 val 2.1674 ms/step 27.3 tok/s 74943 val_sel 2.1702
+step 500 time 13.8s train 1.9337 val 1.9127 ms/step 27.4 tok/s 74874 val_sel 1.9266
+step 750 time 20.7s train 1.7104 val 1.7917 ms/step 27.4 tok/s 74759 val_sel 1.8103
+step 1000 time 27.5s train 1.5992 val 1.7309 ms/step 27.4 tok/s 74698 val_sel 1.7600
+step 1250 time 34.4s train 1.5172 val 1.6658 ms/step 27.4 tok/s 74642 val_sel 1.6934
+step 1500 time 41.3s train 1.4639 val 1.6120 ms/step 27.5 tok/s 74593 val_sel 1.6317
+step 1750 time 48.1s train 1.4051 val 1.5814 ms/step 27.5 tok/s 74499 val_sel 1.6031
+step 2000 time 55.0s train 1.3688 val 1.5562 ms/step 27.5 tok/s 74560 val_sel 1.5768
+step 2182 time 60.0s train 1.3383 val 1.5356 ms/step 27.5 tok/s 74486 val_sel 1.5560
+step 2250 time 61.9s train 1.3277 val 1.5302 ms/step 27.5 tok/s 74455 val_sel 1.5459
+step 2500 time 68.7s train 1.2927 val 1.5107 ms/step 27.5 tok/s 74545 val_sel 1.5310
+step 2750 time 75.6s train 1.2608 val 1.4896 ms/step 27.5 tok/s 74494 val_sel 1.5098
+step 3000 time 82.5s train 1.2211 val 1.4782 ms/step 27.5 tok/s 74429 val_sel 1.5004
+summary: ffn dense steps 3000 time 82.5s train 1.2211 val 1.4782 ms/step 27.4 tok/s 74625 vram 476MiB opt adamw lr 0.001 failed False

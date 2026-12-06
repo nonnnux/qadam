@@ -1,0 +1,4 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+{'ffn': 'dense', 'params': 10700928, 'ffn_params': 7077888, 'batch': 16, 'block': 128, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'device': 'cpu', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 10, 'eval_batches': 20, 'log_every': 50, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': None, 'window': 0, 'topk': 0, 'steps': 50}
+step 50 time 15.7s train 3.1223 val 2.6270 ms/step 310.6 tok/s 6594
+summary: ffn dense steps 50 time 15.7s train 3.1223 val 2.6270 ms/step 310.6 tok/s 6594

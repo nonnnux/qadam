@@ -1,0 +1,17 @@
+cuda available: True, gpu: NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB), bf16: True
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+enwik8 sha1 57b8363b814821dc9d47aa4d41f58733519076b2, vocab 205
+self-check ok: linear lr at step 0 5e-06, step 99 0.0005, step 100 0.000499444, step 999 0
+model: 12 layers, 768 embd, 12 heads, vocab 205, 85228800 parameters
+{'ffn': 'dense', 'params': 85228800, 'ffn_params': 56623104, 'batch': 16, 'block': 128, 'layers': 12, 'heads': 12, 'embd': 768, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'device': 'cuda', 'dtype': 'fp32', 'gpu': 'NVIDIA GeForce RTX 4060 Laptop GPU (7.62 GiB)', 'threads': 8, 'minutes': 0, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'dense', 'window': 0, 'topk': 0, 'steps': 1000, 'kv_bits_per_token': 589824, 'window_kv_bits': 75497472, 'opt': 'adamw', 'm_bits': 32, 'v_bits': 32, 'vocab': 205, 'lr_sched': 'linear', 'qblock': 0, 'norm_state': False, 'diag': False, 'v_octaves': 32, 'm_pow': 1.0, 'rule': 'adam', 'data': 'enwik8'}
+optimizer state: 681830800 bytes, 8.0000 bytes/param
+self-check ok: step 0 loss 5.5696, ln(vocab) 5.3230, difference +0.2466 (allowed 0.5)
+memory: pre_model_bytes 1310720, state_bytes 681830800, weight_bytes 340915200, grad_bytes 340915200
+step 250 time 48.9s train 2.8452 val 2.4824 ms/step 195.0 tok/s 10501 val_sel 2.4316
+step 307 time 60.0s train 2.6016 val 2.3691 ms/step 195.5 tok/s 10473 val_sel 2.3208
+step 500 time 97.7s train 2.2414 val 2.1254 ms/step 195.2 tok/s 10490 val_sel 2.0913
+step 615 time 120.2s train 2.1233 val 2.0462 ms/step 195.4 tok/s 10482 val_sel 2.0102
+step 750 time 146.5s train 2.0228 val 1.9558 ms/step 195.4 tok/s 10482 val_sel 1.9244
+step 922 time 180.1s train 1.9315 val 1.8711 ms/step 195.3 tok/s 10489 val_sel 1.8372
+step 1000 time 195.3s train 1.8917 val 1.8491 ms/step 195.2 tok/s 10494 val_sel 1.8143
+summary: ffn dense steps 1000 time 195.3s train 1.8917 val 1.8491 ms/step 195.2 tok/s 10490 vram 2485MiB opt adamw lr 0.0005 failed False

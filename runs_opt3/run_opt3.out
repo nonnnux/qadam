@@ -1,0 +1,40 @@
+02:10:43
+02:11:34 adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 41.0s train 1.4122 val 1.5753 ms/step 27.2 tok/s 75167 vram 476MiB opt adamw lr 0.001 failed False
+02:12:59 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 75.9s train 1.4187 val 1.5879 ms/step 50.6 tok/s 40498 vram 405MiB opt qadam lr 0.001 failed False
+02:14:24 qadam_m4_v4_qb128_ns0_oct8_mp1_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 75.3s train 1.4043 val 1.5656 ms/step 50.2 tok/s 40792 vram 405MiB opt qadam lr 0.001 failed False
+02:15:49 qadam_m4_v4_qb128_ns0_oct12_mp1_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 76.2s train 1.4076 val 1.5668 ms/step 50.8 tok/s 40342 vram 405MiB opt qadam lr 0.001 failed False
+02:17:14 qadam_m4_v4_qb128_ns0_oct16_mp1_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 75.9s train 1.4113 val 1.5671 ms/step 50.6 tok/s 40513 vram 405MiB opt qadam lr 0.001 failed False
+02:18:46 qadam_m4_v4_qb128_ns0_oct32_mp2_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 83.0s train 1.4271 val 1.5854 ms/step 55.3 tok/s 37005 vram 405MiB opt qadam lr 0.001 failed False
+02:20:10 qadam_m4_v4_qb32_ns0_oct32_mp1_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 75.6s train 1.4329 val 1.5962 ms/step 50.4 tok/s 40642 vram 407MiB opt qadam lr 0.001 failed False
+02:21:35 qadam_m4_v4_qb64_ns0_oct32_mp1_lr0.001_s1337_n1500: summary: ffn dense steps 1500 time 75.6s train 1.4240 val 1.5875 ms/step 50.4 tok/s 40647 vram 406MiB opt qadam lr 0.001 failed False
+02:22:21 adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 41.3s train 1.4117 val 1.5741 ms/step 27.4 tok/s 74712 vram 476MiB opt adamw lr 0.001 failed False
+02:23:46 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 75.9s train 1.4305 val 1.5865 ms/step 50.6 tok/s 40505 vram 405MiB opt qadam lr 0.001 failed False
+02:25:11 qadam_m4_v4_qb128_ns0_oct8_mp1_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 75.7s train 1.4114 val 1.5765 ms/step 50.4 tok/s 40596 vram 405MiB opt qadam lr 0.001 failed False
+02:26:36 qadam_m4_v4_qb128_ns0_oct12_mp1_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 75.7s train 1.4123 val 1.5769 ms/step 50.5 tok/s 40580 vram 405MiB opt qadam lr 0.001 failed False
+02:28:01 qadam_m4_v4_qb128_ns0_oct16_mp1_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 75.9s train 1.4111 val 1.5713 ms/step 50.6 tok/s 40493 vram 405MiB opt qadam lr 0.001 failed False
+02:29:31 qadam_m4_v4_qb128_ns0_oct32_mp2_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 82.0s train 1.4140 val 1.5750 ms/step 54.6 tok/s 37487 vram 405MiB opt qadam lr 0.001 failed False
+02:30:56 qadam_m4_v4_qb32_ns0_oct32_mp1_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 75.7s train 1.4381 val 1.5966 ms/step 50.4 tok/s 40619 vram 407MiB opt qadam lr 0.001 failed False
+02:32:21 qadam_m4_v4_qb64_ns0_oct32_mp1_lr0.001_s1338_n1500: summary: ffn dense steps 1500 time 76.0s train 1.4187 val 1.5773 ms/step 50.6 tok/s 40435 vram 406MiB opt qadam lr 0.001 failed False
+combined config: qadam 64 8 2
+02:33:26 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1337_n1000: summary: ffn dense steps 1000 time 55.0s train 1.5940 val 1.7034 ms/step 55.0 tok/s 37225 vram 406MiB opt qadam lr 0.0005 failed False
+02:34:29 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1337_n1000: summary: ffn dense steps 1000 time 55.0s train 1.5404 val 1.6625 ms/step 55.0 tok/s 37230 vram 406MiB opt qadam lr 0.001 failed False
+02:35:32 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.002_s1337_n1000: summary: ffn dense steps 1000 time 55.4s train 1.5694 val 1.6951 ms/step 55.4 tok/s 36981 vram 406MiB opt qadam lr 0.002 failed False
+combined lr: 0.001
+02:37:03 adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1337_n3000: summary: ffn dense steps 3000 time 82.5s train 1.2212 val 1.4783 ms/step 27.4 tok/s 74646 vram 476MiB opt adamw lr 0.001 failed False
+02:39:45 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1337_n3000: summary: ffn dense steps 3000 time 151.0s train 1.2299 val 1.4838 ms/step 50.3 tok/s 40703 vram 405MiB opt qadam lr 0.001 failed False
+02:42:40 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1337_n3000: summary: ffn dense steps 3000 time 163.3s train 1.2140 val 1.4723 ms/step 54.4 tok/s 37632 vram 406MiB opt qadam lr 0.001 failed False
+02:44:10 adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1338_n3000: summary: ffn dense steps 3000 time 82.5s train 1.2208 val 1.4755 ms/step 27.5 tok/s 74578 vram 476MiB opt adamw lr 0.001 failed False
+02:46:52 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1338_n3000: summary: ffn dense steps 3000 time 150.9s train 1.2412 val 1.4926 ms/step 50.3 tok/s 40728 vram 405MiB opt qadam lr 0.001 failed False
+02:49:48 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1338_n3000: summary: ffn dense steps 3000 time 164.6s train 1.2189 val 1.4833 ms/step 54.9 tok/s 37334 vram 406MiB opt qadam lr 0.001 failed False
+02:51:18 adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1339_n3000: summary: ffn dense steps 3000 time 82.5s train 1.2185 val 1.4800 ms/step 27.5 tok/s 74599 vram 476MiB opt adamw lr 0.001 failed False
+02:54:01 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1339_n3000: summary: ffn dense steps 3000 time 151.5s train 1.2365 val 1.4924 ms/step 50.5 tok/s 40565 vram 405MiB opt qadam lr 0.001 failed False
+02:56:56 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1339_n3000: summary: ffn dense steps 3000 time 164.3s train 1.2149 val 1.4743 ms/step 54.7 tok/s 37408 vram 406MiB opt qadam lr 0.001 failed False
+02:58:26 adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1340_n3000: summary: ffn dense steps 3000 time 82.5s train 1.2142 val 1.4785 ms/step 27.5 tok/s 74578 vram 476MiB opt adamw lr 0.001 failed False
+03:01:08 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1340_n3000: summary: ffn dense steps 3000 time 150.6s train 1.2344 val 1.4928 ms/step 50.2 tok/s 40797 vram 405MiB opt qadam lr 0.001 failed False
+03:04:05 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1340_n3000: summary: ffn dense steps 3000 time 165.9s train 1.2172 val 1.4711 ms/step 55.3 tok/s 37046 vram 406MiB opt qadam lr 0.001 failed False
+03:05:35 adamw_m32_v32_qb0_ns0_oct32_mp1_lr0.001_s1341_n3000: summary: ffn dense steps 3000 time 82.5s train 1.2169 val 1.4783 ms/step 27.4 tok/s 74651 vram 476MiB opt adamw lr 0.001 failed False
+03:08:19 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1341_n3000: summary: ffn dense steps 3000 time 152.2s train 1.2483 val 1.4968 ms/step 50.7 tok/s 40379 vram 405MiB opt qadam lr 0.001 failed False
+03:11:14 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1341_n3000: summary: ffn dense steps 3000 time 164.4s train 1.2139 val 1.4793 ms/step 54.8 tok/s 37381 vram 406MiB opt qadam lr 0.001 failed False
+03:11:51 qadam_m4_v4_qb128_ns0_oct32_mp1_lr0.001_s1337_n500_diag: summary: ffn dense steps 500 time 26.8s train 1.7391 val 1.8655 ms/step 53.6 tok/s 38225 vram 487MiB opt qadam lr 0.001 failed False
+03:12:31 qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.001_s1337_n500_diag: summary: ffn dense steps 500 time 29.2s train 1.7642 val 1.8828 ms/step 58.4 tok/s 35082 vram 488MiB opt qadam lr 0.001 failed False
+DONE

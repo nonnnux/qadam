@@ -1,0 +1,16 @@
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+{'ffn': 'dense', 'params': 10700928, 'ffn_params': 7077888, 'batch': 16, 'block': 128, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'threads': 8, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'binary', 'window': 64, 'topk': 0, 'steps': 1500, 'kv_bits_per_token': 76032, 'window_kv_bits': 4866048}
+step 190 time 60.1s train 2.6624 val 2.3281 ms/step 315.0 tok/s 6501
+step 250 time 79.0s train 2.5624 val 2.2188 ms/step 315.4 tok/s 6493
+step 381 time 120.3s train 2.2105 val 2.1165 ms/step 315.1 tok/s 6500
+step 500 time 157.7s train 2.0401 val 2.0013 ms/step 314.5 tok/s 6511
+step 571 time 180.1s train 1.9696 val 1.9642 ms/step 314.4 tok/s 6514
+step 750 time 236.3s train 1.8318 val 1.8946 ms/step 314.3 tok/s 6515
+step 762 time 240.1s train 1.8247 val 1.8888 ms/step 313.4 tok/s 6535
+step 953 time 300.2s train 1.7382 val 1.8564 ms/step 314.6 tok/s 6509
+step 1000 time 315.0s train 1.7231 val 1.8439 ms/step 314.5 tok/s 6512
+step 1144 time 360.2s train 1.6823 val 1.8052 ms/step 314.1 tok/s 6519
+step 1250 time 393.6s train 1.6583 val 1.8291 ms/step 315.5 tok/s 6491
+step 1334 time 420.0s train 1.6470 val 1.7885 ms/step 313.9 tok/s 6525
+step 1500 time 472.2s train 1.6330 val 1.7906 ms/step 314.1 tok/s 6520
+summary: ffn dense steps 1500 time 472.2s train 1.6330 val 1.7906 ms/step 314.6 tok/s 6510

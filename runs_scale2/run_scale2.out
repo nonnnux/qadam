@@ -1,0 +1,6 @@
+13:02:20
+13:08:26 enwik8_L12_E768_H12_qadam_m4_v4_qb64_ns0_oct8_mp2_lr0.0005_s1337_n1000_diag: summary: ffn dense steps 1000 time 316.8s train 1.8995 val 1.8580 ms/step 316.7 tok/s 6466 vram 2619MiB opt qadam lr 0.0005 failed False
+13:27:05 enwik8_L12_E768_H12_qadam_m4_v4_qb64_ns0_oct12_mp2_lr0.0005_s1337_n4000: summary: ffn dense steps 4000 time 1033.8s train 1.4946 val 1.4917 ms/step 258.4 tok/s 7925 vram 1949MiB opt qadam lr 0.0005 failed False
+13:45:54 enwik8_L12_E768_H12_qadam_m4_v4_qb32_ns0_oct8_mp2_lr0.0005_s1337_n4000: summary: ffn dense steps 4000 time 1044.2s train 1.4919 val 1.4860 ms/step 261.0 tok/s 7845 vram 1960MiB opt qadam lr 0.0005 failed False
+14:06:45 enwik8_L12_E768_H12_qadam_m4_v5_qb64_ns0_oct8_mp2_lr0.0005_s1337_n4000: summary: ffn dense steps 4000 time 1161.7s train 1.4829 val 1.4827 ms/step 290.4 tok/s 7052 vram 1957MiB opt qadam lr 0.0005 failed False
+DONE

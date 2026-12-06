@@ -1,0 +1,25 @@
+self-check ok: binary score = D - 2*hamming, window/causal mask, top-k count
+{'ffn': 'dense', 'params': 10750080, 'ffn_params': 7077888, 'batch': 16, 'block': 256, 'layers': 6, 'heads': 6, 'embd': 384, 'lr': 0.0005, 'warmup': 100, 'seed': 1337, 'threads': 8, 'eval_batches': 20, 'log_every': 250, 'torch': '2.15.0+cu132', 'cpu': 'AMD Ryzen 7 7435HS', 'attn': 'binary', 'window': 32, 'topk': 0, 'steps': 1500, 'kv_bits_per_token': 76032, 'window_kv_bits': 2433024}
+step 91 time 60.6s train 2.8335 val 2.4911 ms/step 663.8 tok/s 6171
+step 181 time 120.2s train 2.5925 val 2.2231 ms/step 661.5 tok/s 6192
+step 250 time 165.6s train 2.4551 val 2.1125 ms/step 658.2 tok/s 6223
+step 272 time 180.1s train 2.3248 val 2.0699 ms/step 658.7 tok/s 6218
+step 364 time 240.4s train 2.0736 val 1.9549 ms/step 656.0 tok/s 6244
+step 456 time 300.7s train 1.8915 val 1.8846 ms/step 654.6 tok/s 6258
+step 500 time 329.4s train 1.8300 val 1.8672 ms/step 652.9 tok/s 6274
+step 547 time 360.2s train 1.7719 val 1.8245 ms/step 654.9 tok/s 6254
+step 639 time 420.6s train 1.6856 val 1.7978 ms/step 656.9 tok/s 6235
+step 730 time 480.5s train 1.6272 val 1.7728 ms/step 658.1 tok/s 6224
+step 750 time 493.6s train 1.6150 val 1.7590 ms/step 656.0 tok/s 6244
+step 821 time 540.3s train 1.5828 val 1.7417 ms/step 657.0 tok/s 6234
+step 912 time 600.0s train 1.5528 val 1.7081 ms/step 657.0 tok/s 6234
+step 1000 time 657.5s train 1.5274 val 1.7027 ms/step 653.3 tok/s 6270
+step 1004 time 660.1s train 1.5264 val 1.7023 ms/step 651.8 tok/s 6285
+step 1096 time 720.6s train 1.5054 val 1.6937 ms/step 656.7 tok/s 6237
+step 1187 time 780.2s train 1.4864 val 1.6861 ms/step 655.0 tok/s 6253
+step 1250 time 821.5s train 1.4757 val 1.6765 ms/step 656.1 tok/s 6243
+step 1279 time 840.5s train 1.4689 val 1.6742 ms/step 657.0 tok/s 6234
+step 1370 time 900.6s train 1.4532 val 1.6650 ms/step 659.6 tok/s 6210
+step 1461 time 960.1s train 1.4384 val 1.6478 ms/step 653.9 tok/s 6264
+step 1500 time 985.6s train 1.4351 val 1.6482 ms/step 654.8 tok/s 6255
+summary: ffn dense steps 1500 time 985.6s train 1.4351 val 1.6482 ms/step 656.9 tok/s 6235
